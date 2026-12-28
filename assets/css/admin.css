@@ -1,0 +1,56 @@
+.sp-free-badge {
+	display: inline-block;
+	margin-left: 8px;
+	padding: 3px 10px;
+	font-size: 12px;
+	font-weight: 600;
+	border-radius: 999px;
+	background: #dcfce7;
+	color: #166534;
+	vertical-align: middle;
+}
+
+.sp-tab-panel {
+	display: none;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-top: 0;
+	padding: 20px 24px;
+}
+
+.sp-tab-panel.is-active {
+	display: block;
+}
+
+.sp-network-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+	gap: 12px;
+	margin-top: 12px;
+}
+
+.sp-network-card {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 10px 12px;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	background: #f9fafb;
+	cursor: pointer;
+}
+
+.sp-network-swatch {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 26px;
+	height: 26px;
+	border-radius: 5px;
+	color: #fff;
+}
+
+.sp-network-swatch svg {
+	width: 15px;
+	height: 15px;
+}

@@ -1,0 +1,222 @@
+/* SharePulse — Frontend Styles (100% Free, Zero External Requests) */
+
+.sp-bar {
+	--sp-gap: 8px;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+	margin: 1.25rem 0;
+	font-family: inherit;
+}
+
+.sp-bar.sp-align-left { justify-content: flex-start; }
+.sp-bar.sp-align-center { justify-content: center; }
+.sp-bar.sp-align-right { justify-content: flex-end; }
+
+.sp-buttons {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--sp-gap);
+}
+
+.sp-btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	background: var(--sp-custom-bg, var(--sp-brand));
+	color: #fff !important;
+	text-decoration: none !important;
+	font-weight: 600;
+	line-height: 1;
+	padding: 9px 14px;
+	border: 2px solid transparent;
+	transition: transform 0.16s ease, opacity 0.16s ease, background-color 0.16s ease, color 0.16s ease;
+	cursor: pointer;
+}
+
+.sp-size-sm .sp-btn { padding: 6px 10px; font-size: 12px; }
+.sp-size-md .sp-btn { padding: 9px 14px; font-size: 14px; }
+.sp-size-lg .sp-btn { padding: 12px 18px; font-size: 16px; }
+
+.sp-style-rounded .sp-btn { border-radius: 6px; }
+.sp-style-flat .sp-btn { border-radius: 0; }
+.sp-style-circle .sp-btn { border-radius: 999px; }
+.sp-style-outline .sp-btn {
+	background: transparent;
+	color: var(--sp-custom-bg, var(--sp-brand)) !important;
+	border-color: var(--sp-custom-bg, var(--sp-brand));
+}
+.sp-style-outline .sp-btn:hover {
+	background: var(--sp-custom-hover, var(--sp-brand));
+	color: #fff !important;
+}
+
+.sp-anim-lift .sp-btn:hover { transform: translateY(-2px); }
+.sp-anim-scale .sp-btn:hover { transform: scale(1.06); }
+.sp-anim-fade .sp-btn:hover { opacity: 0.82; }
+
+.sp-has-custom-color .sp-btn:hover {
+	background: var(--sp-custom-hover, var(--sp-custom-bg));
+}
+
+.sp-icon {
+	display: inline-flex;
+	width: 1.15em;
+	height: 1.15em;
+	flex-shrink: 0;
+}
+
+.sp-icon svg {
+	width: 100%;
+	height: 100%;
+	display: block;
+}
+
+.sp-count {
+	font-size: 0.85em;
+	opacity: 0.9;
+}
+
+.sp-total {
+	display: inline-flex;
+	flex-direction: column;
+	align-items: center;
+	padding-right: 10px;
+	border-right: 1px solid rgba(0, 0, 0, 0.12);
+	line-height: 1.1;
+}
+
+.sp-total-num {
+	font-size: 1.25em;
+	font-weight: 700;
+}
+
+.sp-total-label {
+	font-size: 11px;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	opacity: 0.7;
+}
+
+/* Floating Sidebar */
+.sp-pos-sidebar {
+	position: fixed;
+	top: 50%;
+	transform: translateY(-50%);
+	z-index: 9990;
+	margin: 0;
+}
+
+.sp-pos-sidebar.sp-side-left { left: 10px; }
+.sp-pos-sidebar.sp-side-right { right: 10px; }
+
+.sp-pos-sidebar .sp-buttons {
+	flex-direction: column;
+}
+
+.sp-pos-sidebar .sp-btn {
+	padding: 10px;
+}
+
+/* Fly-In */
+.sp-flyin {
+	position: fixed;
+	bottom: 20px;
+	z-index: 9995;
+	max-width: 340px;
+	background: #fff;
+	color: #1f2937;
+	border-radius: 10px;
+	padding: 16px 18px;
+	box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+}
+
+.sp-flyin-right { right: 20px; }
+.sp-flyin-left { left: 20px; }
+
+/* Popup */
+.sp-popup-backdrop {
+	position: fixed;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.52);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 10000;
+	padding: 16px;
+}
+
+.sp-popup-backdrop[hidden],
+.sp-flyin[hidden] {
+	display: none !important;
+}
+
+.sp-popup-dialog {
+	position: relative;
+	width: 100%;
+	max-width: 480px;
+	background: #fff;
+	color: #1f2937;
+	border-radius: 12px;
+	padding: 28px 24px 22px;
+	box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+	text-align: center;
+}
+
+.sp-overlay-title {
+	margin: 0 0 8px;
+	font-size: 1.2rem;
+	font-weight: 700;
+}
+
+.sp-overlay-message {
+	margin: 0 0 14px;
+	opacity: 0.8;
+}
+
+.sp-close {
+	position: absolute;
+	top: 8px;
+	right: 10px;
+	background: transparent;
+	border: 0;
+	font-size: 24px;
+	line-height: 1;
+	cursor: pointer;
+	color: #6b7280;
+}
+
+.sp-close:hover { color: #111827; }
+
+/* On-Media Overlay */
+.sp-media-wrap {
+	position: relative;
+	display: inline-block;
+	max-width: 100%;
+}
+
+.sp-pos-media {
+	position: absolute;
+	margin: 0;
+	z-index: 10;
+	opacity: 0;
+	transition: opacity 0.2s ease;
+}
+
+.sp-media-wrap:hover .sp-pos-media,
+.sp-media-wrap:focus-within .sp-pos-media {
+	opacity: 1;
+}
+
+.sp-media-top-left { top: 10px; left: 10px; }
+.sp-media-top-right { top: 10px; right: 10px; }
+.sp-media-bottom-left { bottom: 10px; left: 10px; }
+.sp-media-bottom-right { bottom: 10px; right: 10px; }
+
+.sp-pos-media .sp-btn { padding: 7px; }
+
+@media (max-width: 767px) {
+	.sp-hide-mobile { display: none !important; }
+}

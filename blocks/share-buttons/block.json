@@ -1,0 +1,26 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 2,
+	"name": "sharepulse/share-buttons",
+	"title": "SharePulse Share Buttons",
+	"category": "widgets",
+	"icon": "share",
+	"description": "Display customizable social share buttons anywhere in your content.",
+	"keywords": [ "social", "share", "buttons" ],
+	"supports": {
+		"html": false,
+		"align": [ "left", "center", "right", "wide" ]
+	},
+	"attributes": {
+		"style": {
+			"type": "string",
+			"default": ""
+		},
+		"showCounts": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"editorScript": "sharepulse-block-editor",
+	"style": "sharepulse-frontend"
+}
